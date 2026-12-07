@@ -1,4 +1,4 @@
-<div align="center">
+ <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,50:a855f7,100:22d3ee&height=220&section=header&text=Hi%20there,%20I'm%20Ranim%20%F0%9F%91%8B&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Securing%20networks%20by%20day%20%E2%80%A2%20Shipping%20full-stack%20apps%20by%20night&descAlignY=55&descSize=18" width="100%"/>
 
@@ -33,25 +33,19 @@ ranim@tek-up:~$ ./skills.sh --list
 <tr>
 <td>
 
-**🔭 Currently working on**
-Automated security pipelines with GitHub Actions & AI agents
-
-</td>
-<td>
-
 **🌱 Currently learning**
 Cybersecurity — Networks & Systems Security
 
 </td>
-</tr>
-<tr>
 <td>
 
 **🤝 Open to**
 Internships & junior roles in dev / security
 
 </td>
-<td>
+</tr>
+<tr>
+<td colspan="2">
 
 **⚡ Fun fact**
 Debugging deployments at 2AM is basically a hobby now 🐛
@@ -147,6 +141,7 @@ Built to demonstrate MCP vs. standard RAG for a university jury.
 
 </td>
 </tr>
+
 <tr>
 <td width="50%" valign="top">
 
@@ -164,6 +159,39 @@ Built at Topcode Softwares as an internal security tooling project.
 IoT environmental monitoring for fiber optic chambers.
 
 `ESP32` `LoRa` `Real-time Dashboard`
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### 🔐 TLS & Phishing Auditor
+Web-based tool for TLS security auditing, X.509 certificate analysis, HSTS verification and phishing website detection using Machine Learning.
+
+`Python` `Flask` `TLS 1.0–1.3` `X.509` `HSTS` `Gradient Boosting`
+
+</td>
+<td width="50%" valign="top">
+
+### 🎟️ TuniPass
+Event management and online ticketing platform built with Symfony.
+
+`PHP` `Symfony 7.4` `Twig` `CSS` `JavaScript`
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### 💍 Wedding Dream
+Decentralized wedding application built on the Ethereum blockchain.
+
+`Solidity` `Web3.js` `HTML5` `CSS3` `MetaMask` `Ganache` `Remix IDE`
+
+</td>
+<td width="50%" valign="top">
 
 </td>
 </tr>
