@@ -34,7 +34,7 @@ ranim@tek-up:~$ ./skills.sh --list
 <td>
 
 **🌱 Currently learning**
-Cybersecurity — Networks & Systems Security
+CompTIA Security+ — Certification Preparation 🔐
 
 </td>
 <td>
@@ -111,6 +111,17 @@ Debugging deployments at 2AM is basically a hobby now 🐛
 
 </div>
 
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
+
+## 📜 Certifications & Learning
+
+<div align="center">
+
+![PCAP](https://img.shields.io/badge/PCAP-Certified%20Associate%20in%20Python%20Programming-7c3aed?style=for-the-badge&logo=python&logoColor=white)
+
+![Security+](https://img.shields.io/badge/CompTIA%20Security%2B-In%20Progress-9333EA?style=for-the-badge&logo=comptia&logoColor=white)
+
+</div>
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
 
@@ -167,9 +178,11 @@ IoT environmental monitoring for fiber optic chambers.
 <td width="50%" valign="top">
 
 ### 🔐 TLS & Phishing Auditor
-Web-based tool for TLS security auditing, X.509 certificate analysis, HSTS verification and phishing website detection using Machine Learning.
+Web-based tool for TLS security auditing, X.509 certificate analysis, HSTS verification and phishing website detection.
 
 `Python` `Flask` `TLS 1.0–1.3` `X.509` `HSTS` `Gradient Boosting`
+
+[View Repository](https://github.com/ranyym/audit_tls)
 
 </td>
 <td width="50%" valign="top">
